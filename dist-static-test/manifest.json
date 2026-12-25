@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "LifeNest - Personal Organizer",
+  "short_name": "LifeNest",
+  "description": "Your personal documents, bills and reminders organizer.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5FC",
+  "theme_color": "#7054E8",
+  "icons": [
+  {
+    "src": "/lifenest-192.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "/lifenest-512.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  }
+]
+  
+}
